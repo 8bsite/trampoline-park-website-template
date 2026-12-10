@@ -14,16 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:nav`: `.nav__menu` `.menu__close` `.menu__list`
-  - `section-script:contact`: `.ct__form` `.ct__status` `data-error` `data-sent`
-  - `scene-script:opening`: `.op__jumper` `.op__wave` `.op__bed` `.op__fan`
-  - `scene-script:zones`: `.zn__row` `.zn__disc` `.zn__name` `.zn__body`
-  - `scene-script:parties`: `.pt__route` `.pt__stops` `.pt__ball` `.pt__ball-in` `.pt__dash` `.pt__trail` `.pt__pop`
-  - `scene-script:prices`: `.pr__row`
-  - `scene-script:faq`: `.fq__list` `.fq__mark` `.fq__item`
-  - `scene-script:footer`: `.ft__mark-wrap` `.ft__mark` `.ft__disc` `.c`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Bounce` is 6, `Hopla` is 5.
 - The wavy section edges are inline SVGs (class m-wave); each coloured section starts with one. Their colour follows the section's background.
 - The sessions background run (the scene:sessions keyframes) goes through --color-4, --color-5, --color-2 and --color-3, and the Glow Night glow is --shadow-2, drawn in --color-4: recolour through the tokens and the run follows.
@@ -37,7 +28,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - Book (nav), Book a jump (first screen and prices): now #contact; owner's target: your online booking page.
 - Book a party (parties): now #contact; owner's target: your party booking page or enquiry form.
 - Enter this month's league (league): now #contact; owner's target: your league entry form, or remove the link.
-- The form in `#contact` (fields `name`, `email`, `date`, `jumpers`, `session`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `email`, `date`, `jumpers`, `session`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Hopla (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (28, Unsplash: opening 4, zones 6, airtime 1, sessions 5, parties 5, landing 2, league 1, rules 1, footer 3): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.

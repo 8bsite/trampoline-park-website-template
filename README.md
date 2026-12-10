@@ -1,6 +1,6 @@
 # Free HTML trampoline park website template with scroll animations and no libraries
 
-Trampoline park website template: a one-page site for an indoor venue that sells sessions, passes and birthday parties, with zones, a timetable, a party route, a café, a league table and a booking form. The look is cream, red and yellow with wavy edges and big condensed type. Its scroll motion runs on CSS with no JavaScript libraries, in one HTML file with an AGENTS.md, so an AI agent can adapt it to your park.
+Trampoline park website template: a single long page for an indoor bounce venue that sells jump sessions, passes and birthday parties, with zones, a timetable, a party route, a café, a league table, a booking form. Cream, red and yellow bands with wavy edges give the look. Squashing and hopping come from CSS, with no JavaScript libraries, kept in one HTML file beside an AGENTS.md that lets an AI agent adapt it to your park.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) ![one HTML file: no build](https://img.shields.io/badge/one%20HTML%20file-no%20build-orange) ![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
 
@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Turn this template into the site for <my venue: city and address, zones with age limits, sessions with days and times, pass prices, the party offer, café menu, safety rules, opening hours, how guests book>. Replace the venue name, zones, sessions and passes first. Keep a --len number matching the headline word and the footer wordmark. Motion is CSS scroll-driven animation plus the inline kit: keep the gate script in the head, the section ids, the data-8b-section and data-8b-motion attributes and the classes AGENTS.md lists; add no animation library. Ask me for missing facts; never invent prices, hours, addresses, safety rules, reviews or contacts.
 ```
 
-If you vibe code a trampoline park website template for Claude Code, Cursor or Codex, start with the facts only the venue can supply: name, address, opening hours, session times with age limits, pass prices, the party offer, the café menu and the safety rules. The demo's rules, waiver, parking and league times are invented. The opening fan's three card positions are set in its CSS, and the timetable's colour run reads the --color variables by name, so change their values, not their names. The league's slide from last week's order is written in its CSS row by row: when that order changes, the agent rewrites those offsets; the data-week numbers are not read by the motion.
+Suppose you vibe code a trampoline park website template using Claude Code, Cursor or Codex: the first job is gathering what only the venue knows: its name, address, opening hours, session times with age limits, pass prices, the party offer, the café menu and the safety rules. The demo's rules, waiver, parking and league times are invented. The opening fan's three card positions are set in its CSS, and the timetable's colour run reads the --color variables by name, so change their values, not their names. The league's slide from last week's order is written in its CSS row by row: when that order changes, the agent rewrites those offsets; the data-week numbers are not read by the motion.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=trampoline-park-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -61,7 +61,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=tramp
 ## Questions
 
 **Does the booking form send requests?**  
-No. The Ask for a slot form checks the name, email, date and number of jumpers, shows a thank-you line and clears itself, but sends nothing. Connect Formspree or Netlify Forms, or remove the form together with its script and keep the email link. AGENTS.md has the steps. Also edit the promise to reply within the hour.
+No. The Ask for a slot form checks the name, email, date and number of jumpers, then prints a thank-you line and wipes the fields, yet no enquiry leaves the page. Send it through Formspree or Netlify Forms, or cut the form out with the script that drives it and let the email link carry bookings. AGENTS.md has the steps. Also edit the promise to reply within the hour.
 
 **Is this trampoline park template only for trampoline parks?**  
 No. The zone list, session tickets, pass cards and party route also suit a soft play centre, a ninja or climbing park or any kids' party venue. Rename the zones and sessions, change the age stickers and delete the league if you run no competitions. AGENTS.md lists what to remove with a section.
@@ -71,7 +71,7 @@ Edit the plain text in index.html. Each session ticket holds days and times, a n
 
 ## Is it the right base?
 
-Choose this template when families book time on equipment: a bounce centre, an indoor play centre, a ninja or climbing park, a venue that lives on birthday parties. This is the light build: the same look and the same bounces, with no animation library and no script from a CDN. Measured here, it downloads about 39 KB of code gzipped in one file; the GSAP version needs about 92 KB and five more requests. For one dated event with a lineup, the [festival](https://8b.com/templates/ondo/) template fits better. Booking is the weak spot: the Book buttons and the form have no live availability, payment or waiver tool behind them.
+Choose this template when families book time on equipment: a bounce centre, an indoor play centre, a ninja or climbing park, a venue that lives on birthday parties. This is the light build, keeping the look and the bounces but leaving out any animation library and any CDN request. Our test download for the park page weighs about 39 KB gzipped, one file; the GSAP version needs about 92 KB and five more requests. For one dated event with a lineup, the [festival](https://8b.com/templates/ondo/) template fits better. Booking is the weak spot: the Book buttons and the form have no live availability, payment or waiver tool behind them.
 
 ## Before you publish
 
@@ -80,9 +80,9 @@ Choose this template when families book time on equipment: a bounce centre, an i
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 153 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 113+ (it uses color-mix(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout, while any load-in or looping animation still plays; with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 177 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 113+ (it uses color-mix(), container query units, cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, MotionPathPlugin, Lenis 1.3.27 from jsDelivr, 128 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, MotionPathPlugin, Lenis 1.3.27 from jsDelivr, 126 KB; its scroll motion also plays in Firefox. Use one of the two files.
 
 ## License
 
