@@ -1,0 +1,5 @@
+/* layout: from the HTML version's <style data-8b-part="layout"> block */
+@layer template.layout {
+.wrap { width: 100%; max-width: 1440px; margin-inline: auto; padding-inline: var(--space-2); }
+.band { position: relative; padding-block: var(--space-1); overflow-x: clip; }
+}

@@ -1,0 +1,9 @@
+/* scene:parties: from the HTML version's <style data-8b-part="scene:parties"> block */
+@layer template.scenes {
+[data-8b-live] #parties .pt__ball { display: block; translate: var(--parties-x, 0px) var(--parties-y, 0px); }
+[data-8b-live] #parties .pt__ball-in { translate: var(--parties-hop-x, 0px) var(--parties-hop-y, 0px); scale: var(--parties-sx, 1) var(--parties-sy, 1); }
+[data-8b-live] #parties .pt__pop { transform-origin: 50% 60%; scale: var(--parties-pop, 1); }
+@media (min-width: 901px) {
+  [data-8b-live] #parties .pt__trail { stroke-dasharray: var(--parties-dash, none); stroke-dashoffset: var(--parties-gap, 0px); }
+}
+}

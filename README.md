@@ -64,7 +64,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=tramp
 No. The Ask for a slot form checks the name, email, date and number of jumpers, then prints a thank-you line and wipes the fields, yet no enquiry leaves the page. Send it through Formspree or Netlify Forms, or cut the form out with the script that drives it and let the email link carry bookings. AGENTS.md has the steps. Also edit the promise to reply within the hour.
 
 **Is this trampoline park template only for trampoline parks?**  
-No. The zone list, session tickets, pass cards and party route also suit a soft play centre, a ninja or climbing park or any kids' party venue. Rename the zones and sessions, change the age stickers and delete the league if you run no competitions. AGENTS.md lists what to remove with a section.
+No. The zone list, session tickets, pass cards and party route also suit a soft play centre, a ninja or climbing park or any kids' party venue. Rename the zones and sessions, change the age stickers and delete the league if you run no competitions. AGENTS.md lists what to remove with a section. The Next.js version splits the page into one React component per section, while the park colours and fonts from DESIGN.md become a [Tailwind design system v4](https://8b.com/templates/tailwind-design-system/) in the theme file.
 
 **How do I change the session times and prices?**  
 Edit the plain text in index.html. Each session ticket holds days and times, a name, one line and an age group, and each pass card a name, a price and a line. The booking form has its own session list, the contact section its own opening hours, and the first screen an Open 7 days sticker, so check all three.
@@ -77,6 +77,15 @@ Choose this template when families book time on equipment: a bounce centre, an i
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, email, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/trampoline-park-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

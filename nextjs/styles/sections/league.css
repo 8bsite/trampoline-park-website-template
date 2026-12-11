@@ -1,0 +1,29 @@
+/* section:league: from the HTML version's <style data-8b-part="section:league"> block */
+@layer template.sections {
+#league { background: var(--color-3); color: var(--color-6); }
+#league .m-wave { color: var(--color-3); }
+#league :focus-visible { outline-color: var(--color-4); }
+#league .lg__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(36px, 6vw, 96px); align-items: start; }
+#league .lg__head { display: grid; gap: 22px; justify-items: start; }
+#league .lg__title { color: var(--color-4); font-size: clamp(56px, 7.6vw, 124px); }
+#league .lg__photo { width: min(78%, 340px); aspect-ratio: 3 / 4; rotate: -5deg; margin-top: 16px; }
+#league .lg__caption { color: var(--color-4); margin-bottom: 18px; }
+#league .lg__table { display: grid; grid-template-columns: clamp(40px, 5vw, 64px) minmax(0, 1fr); gap: 0 14px; }
+#league .lg__ranks, #league .lg__rows { display: grid; gap: 12px; grid-auto-rows: 78px; }
+#league .lg__ranks li { display: grid; place-items: center; color: var(--color-4); }
+#league .lg__row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 18px; padding: 0 22px; }
+#league .lg__name, #league .lg__time { font-size: clamp(26px, 2.6vw, 38px); }
+#league .lg__time { color: var(--color-2); }
+#league .lg__group { min-width: 70px; }
+#league .lg__note { margin-top: 22px; max-width: 46ch; color: var(--color-1); }
+@media (max-width: 900px) {
+  #league .lg__grid { grid-template-columns: 1fr; }
+  #league .lg__photo { display: none; }
+}
+@media (max-width: 480px) {
+  #league .lg__ranks, #league .lg__rows { grid-auto-rows: 70px; gap: 10px; }
+  #league .lg__row { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto; gap: 0 10px; padding: 0 14px; align-content: center; }
+  #league .lg__group { grid-row: 2; grid-column: 1; }
+  #league .lg__time { grid-row: 1 / span 2; grid-column: 2; }
+}
+}

@@ -1,0 +1,5 @@
+/* scene:zones: from the HTML version's <style data-8b-part="scene:zones"> block */
+@layer template.scenes {
+[data-8b-live] #zones .zn__disc { translate: var(--zones-x, 0px) var(--zones-y, 0px); scale: var(--zones-sx, 1) var(--zones-sy, 1); }
+[data-8b-live] #zones .zn__name { translate: 0px var(--zones-lift, 0px); scale: 1 var(--zones-squash, 1); }
+}

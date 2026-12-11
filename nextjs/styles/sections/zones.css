@@ -1,0 +1,29 @@
+/* section:zones: from the HTML version's <style data-8b-part="section:zones"> block */
+@layer template.sections {
+#zones { background: var(--color-1); color: var(--color-3); --disc: clamp(150px, 21vw, 300px); }
+#zones .m-wave { color: var(--color-1); }
+#zones .zn__title { text-align: center; font-size: clamp(56px, 10.4vw, 168px); max-width: 12ch; margin-inline: auto; }
+#zones .zn__lead { max-width: 38ch; margin: clamp(28px, 4vw, 48px) auto 0; text-align: center; }
+#zones .zn__list { margin-top: clamp(56px, 8vw, 120px); display: grid; gap: clamp(48px, 11vw, 160px); }
+#zones .zn__row { display: grid; grid-template-columns: minmax(0, 1fr) var(--disc); align-items: center; gap: clamp(24px, 4vw, 64px); width: min(100%, 980px); }
+#zones .zn__row:nth-child(odd) { margin-left: auto; }
+#zones .zn__row:nth-child(odd) .zn__disc { order: 1; }
+#zones .zn__row:nth-child(even) { grid-template-columns: var(--disc) minmax(0, 1fr); }
+#zones .zn__row:nth-child(odd) .zn__body { justify-items: end; text-align: right; }
+#zones .zn__disc { width: var(--disc); transform-origin: 50% 100%; z-index: 1; }
+#zones .zn__row:nth-child(1) .zn__disc { z-index: 6; }
+#zones .zn__row:nth-child(2) .zn__disc { z-index: 5; }
+#zones .zn__row:nth-child(3) .zn__disc { z-index: 4; }
+#zones .zn__row:nth-child(4) .zn__disc { z-index: 3; }
+#zones .zn__row:nth-child(5) .zn__disc { z-index: 2; }
+#zones .zn__body { display: grid; gap: 14px; justify-items: start; }
+#zones .zn__name { color: var(--color-2); font-size: clamp(46px, 7.4vw, 118px); -webkit-text-stroke: .05em var(--color-6); paint-order: stroke fill; transform-origin: 50% 100%; }
+#zones .zn__body .m-text { max-width: 40ch; }
+#zones .zn__tag { rotate: -4deg; }
+@media (max-width: 700px) {
+  #zones { --disc: 46vw; }
+  #zones .zn__row, #zones .zn__row:nth-child(even) { grid-template-columns: 1fr; gap: 14px; }
+  #zones .zn__row:nth-child(odd) .zn__disc { order: 0; justify-self: end; }
+  #zones .zn__row:nth-child(odd) .zn__body { justify-items: start; text-align: left; }
+}
+}

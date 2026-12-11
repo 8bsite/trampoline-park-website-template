@@ -1,0 +1,85 @@
+/* section:opening: from the HTML version's <style data-8b-part="section:opening"> block */
+@layer template.sections {
+#opening { position: relative; isolation: isolate; background: var(--color-1); --edge: clamp(150px, 19vw, 250px); }
+#opening .op__stage { position: sticky; top: 0; height: calc(100svh - var(--edge) * .22 - 26px); min-height: 600px; overflow: clip; }
+#opening .op__title { position: absolute; left: var(--space-2); right: var(--space-2); top: clamp(64px, 9svh, 84px); text-align: center; transform-origin: 50% 100%; }
+#opening .op__title-in { display: block; font-size: min(56svh, (100vw - 2 * var(--space-2)) / (var(--len) * .42)); line-height: .8; transform-origin: 50% 100%; }
+#opening .op__jumper { position: absolute; left: 50%; top: 37%; width: clamp(170px, 19vw, 270px); margin-left: calc(clamp(170px, 19vw, 270px) / -2); aspect-ratio: 3 / 4; z-index: 2; transform-origin: 50% 100%; }
+#opening .op__pop, #opening .op__bob { width: 100%; height: 100%; }
+#opening .op__bob { border-radius: var(--radius-1); overflow: hidden; border: 7px solid var(--color-6); background: var(--color-6); box-shadow: var(--shadow-1); transform-origin: 50% 100%; }
+#opening .op__img { width: 100%; height: 100%; object-fit: cover; object-position: 52% 40%; }
+#opening .op__logo { position: absolute; left: 50%; top: calc(37% + clamp(170px, 19vw, 270px) * 4 / 3 - .55em); translate: -50% 0; z-index: 3; color: var(--color-3); font-size: clamp(60px, 7.4vw, 104px); white-space: nowrap; }
+#opening .op__col { position: absolute; bottom: clamp(70px, 12svh, 110px); width: min(300px, 27vw); display: grid; gap: 18px; justify-items: start; z-index: 1; }
+#opening .op__col--l { left: var(--space-2); }
+#opening .op__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+#opening .op__col--r { right: var(--space-2); text-align: right; justify-items: end; }
+#opening .op__sticker { position: absolute; z-index: 4; }
+#opening .op__sticker--1 { left: calc(50% - min(28svh, (100vw - 2 * var(--space-2)) / 2.4)); top: clamp(76px, 13svh, 116px); }
+#opening .op__sticker--2 { right: calc(50% - min(28svh, (100vw - 2 * var(--space-2)) / 2.4)); top: clamp(250px, 40svh, 330px); }
+#opening .op__sticker--1 .op__sticker-in { rotate: -12deg; }
+#opening .op__sticker--2 .op__sticker-in { rotate: 9deg; }
+#opening .op__sticker-in { display: block; }
+#opening .op__bed { position: relative; z-index: 5; overflow-x: clip; background: linear-gradient(to bottom, transparent 0 var(--edge), var(--color-2) var(--edge)); color: var(--color-6); min-height: 100svh; padding: calc(var(--edge) * .86) 0 var(--space-1); }
+#opening .op__wave { color: var(--color-2); top: 0; bottom: auto; height: calc(var(--edge) + 1px); }
+#opening .op__bed-in { position: relative; z-index: 1; background: var(--color-2); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
+#opening .op__bed-copy { display: grid; gap: 26px; justify-items: start; }
+#opening .op__h2 { color: var(--color-1); }
+#opening .op__fan { position: relative; height: clamp(360px, 38vw, 520px); }
+#opening .op__card { position: absolute; width: 44%; aspect-ratio: 4 / 5; }
+#opening .op__card:nth-child(1) { left: 0; top: 14%; }
+#opening .op__card:nth-child(2) { left: 28%; top: 0; z-index: 1; }
+#opening .op__card:nth-child(3) { left: 56%; top: 20%; }
+#opening .op__card-in { width: 100%; height: 100%; }
+#opening .op__card:nth-child(1) .op__card-in { rotate: -9deg; }
+#opening .op__card:nth-child(2) .op__card-in { rotate: 3deg; }
+#opening .op__card:nth-child(3) .op__card-in { rotate: 11deg; }
+#opening .op__card .m-badge-2, #opening .op__card .m-badge { position: absolute; left: 50%; bottom: -16px; translate: -50% 0; rotate: -4deg; z-index: 2; }
+#opening .op__card .op__frame { width: 100%; height: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  #opening .op__title { animation: op-land .95s cubic-bezier(.25, .8, .35, 1) backwards; }
+  #opening .op__pop { animation: op-pop .8s .08s cubic-bezier(.3, 1.4, .5, 1) backwards; }
+  #opening .op__bob { animation: op-bob 1.35s .9s infinite; }
+  #opening .op__logo { animation: op-logo .7s .3s cubic-bezier(.3, 1.5, .5, 1) backwards; }
+  #opening .op__sticker--1 .op__sticker-in { animation: op-slap .45s .55s cubic-bezier(.3, 1.4, .5, 1) backwards; }
+  #opening .op__sticker--2 .op__sticker-in { animation: op-slap .45s .7s cubic-bezier(.3, 1.4, .5, 1) backwards; }
+  #opening .op__wob { animation: op-wob 3.2s 1.2s ease-in-out infinite; }
+  #opening .op__col { animation: op-rise .6s .35s cubic-bezier(.3, .8, .3, 1) backwards; }
+}
+@keyframes op-land {
+  0% { transform: translateY(26%) scaleY(1.1); }
+  55% { transform: translateY(-4%) scaleY(1); }
+  78% { transform: translateY(0) scaleY(.9); }
+  100% { transform: translateY(0) scaleY(1); }
+}
+@keyframes op-pop { 0% { transform: translateY(18%) scale(.7); } 100% { transform: none; } }
+@keyframes op-bob {
+  0% { transform: translateY(0) scale(1.06, .92); animation-timing-function: cubic-bezier(.2, .7, .4, 1); }
+  14% { transform: translateY(-8px) scale(.97, 1.04); animation-timing-function: cubic-bezier(.2, .7, .4, 1); }
+  50% { transform: translateY(-38px) scale(1, 1); animation-timing-function: cubic-bezier(.6, 0, .8, .3); }
+  92% { transform: translateY(-2px) scale(.98, 1.03); }
+  100% { transform: translateY(0) scale(1.06, .92); }
+}
+@keyframes op-logo { 0% { transform: translateY(45%) scale(.8); } 100% { transform: none; } }
+@keyframes op-slap { 0% { transform: scale(1.7) rotate(-14deg); opacity: 0; } 55% { transform: scale(.92); opacity: 1; } 100% { transform: none; } }
+@keyframes op-wob { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-5deg) translateY(-3px); } }
+@keyframes op-rise { 0% { transform: translateY(22px); opacity: 0; } 100% { transform: none; opacity: 1; } }
+@media (max-width: 900px) {
+  #opening .op__bed-in { grid-template-columns: 1fr; }
+  #opening .op__fan { height: clamp(300px, 80vw, 460px); }
+}
+@media (max-width: 640px) {
+  #opening .op__stage { min-height: 640px; }
+  #opening .op__title { top: 72px; }
+  #opening .op__jumper { top: 170px; width: 180px; margin-left: -90px; }
+  #opening .op__logo { top: calc(170px + 180px * 4 / 3 - .55em); font-size: 58px; }
+  #opening .op__col { position: absolute; width: auto; left: var(--space-2); right: var(--space-2); }
+  #opening .op__col--l { top: calc(170px + 180px * 4 / 3 + 48px); bottom: auto; gap: 16px; }
+  #opening .op__col--r { display: none; }
+  #opening .op__sticker--1 { left: 8px; top: 300px; }
+  #opening .op__sticker--2 { right: 8px; top: 214px; }
+  #opening .op__sticker .m-badge, #opening .op__sticker .m-badge-2 { font-size: 16px; }
+  #opening .op__card { width: 48%; }
+  #opening .op__card:nth-child(2) { left: 26%; }
+  #opening .op__card:nth-child(3) { left: 50%; }
+}
+}

@@ -1,0 +1,23 @@
+/* section:faq: from the HTML version's <style data-8b-part="section:faq"> block */
+@layer template.sections {
+#faq { background: var(--color-4); color: var(--color-3); }
+#faq .m-wave { color: var(--color-4); }
+#faq .fq__grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+#faq .fq__head { display: grid; gap: 20px; }
+#faq .fq__title { color: var(--color-2); font-size: clamp(60px, 8.4vw, 136px); max-width: 6ch; }
+#faq .fq__list { position: relative; border-top: 3px solid var(--color-3); }
+#faq .fq__mark { position: absolute; top: -18px; left: calc(-1 * clamp(110px, 11vw, 170px)); width: clamp(90px, 9vw, 140px); text-align: center; font-family: var(--font-1); font-size: clamp(110px, 12vw, 190px); font-weight: 800; font-stretch: 75%; font-variation-settings: "opsz" 96; line-height: .8; color: var(--color-2); -webkit-text-stroke: .06em var(--color-6); paint-order: stroke fill; transform-origin: 50% 100%; pointer-events: none; }
+#faq .fq__item { border-bottom: 3px solid var(--color-3); }
+#faq .fq__q { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; cursor: pointer; list-style: none; }
+#faq .fq__q::-webkit-details-marker { display: none; }
+#faq .fq__icon { position: relative; flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--color-3); }
+#faq .fq__icon::before, #faq .fq__icon::after { content: ""; position: absolute; left: 11px; top: 18.5px; width: 18px; height: 3px; border-radius: 2px; background: var(--color-4); }
+#faq .fq__icon::after { rotate: 90deg; transition: rotate .3s; }
+#faq details[open] .fq__icon::after { rotate: 0deg; }
+#faq .fq__a { max-width: 60ch; padding: 0 0 24px; }
+@media (max-width: 900px) {
+  #faq .fq__grid { grid-template-columns: 1fr; }
+  #faq .fq__list { margin-left: 58px; }
+  #faq .fq__mark { top: 2px; left: -60px; width: 50px; font-size: 76px; }
+}
+}

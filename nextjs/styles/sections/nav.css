@@ -1,0 +1,26 @@
+/* section:nav: from the HTML version's <style data-8b-part="section:nav"> block */
+@layer template.sections {
+#nav { position: fixed; inset: 0 0 auto 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px var(--space-2); transition: translate .45s cubic-bezier(.3, .7, .3, 1); }
+#nav.is-hidden { translate: 0 -120%; }
+#nav .nav__logo { color: var(--color-2); text-decoration: none; }
+#nav .nav__right { display: flex; align-items: center; gap: 10px; }
+#nav .nav__book { min-height: 48px; padding: 0 22px; font-size: 21px; }
+#nav .nav__lines { display: inline-grid; gap: 4px; width: 18px; }
+#nav .nav__lines::before, #nav .nav__lines::after { content: ""; height: 2px; border-radius: 2px; background: currentColor; }
+#nav .nav__lines::after { width: 12px; }
+#nav .menu { position: fixed; inset: 0; z-index: 60; overflow-y: auto; background: var(--color-1); color: var(--color-3); padding: 18px var(--space-2) 40px; }
+#nav .menu[hidden] { display: none; }
+#nav .menu__top { display: flex; justify-content: space-between; align-items: center; }
+#nav .menu__list { margin-top: clamp(24px, 6vh, 64px); display: grid; gap: 2px; }
+#nav .menu__list a { display: inline-block; color: var(--color-2); text-decoration: none; font-size: clamp(48px, 9vh, 96px); }
+#nav .menu__list a:focus-visible { outline-color: var(--color-3); }
+#nav .menu__foot { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; }
+@media (hover: hover) {
+  #nav .menu__list a:hover { color: var(--color-3); }
+}
+@media (max-width: 560px) {
+  #nav { padding-top: 10px; padding-bottom: 10px; }
+  #nav .nav__book { padding: 0 16px; font-size: 19px; min-height: 44px; }
+  #nav .m-btn-2 { padding: 0 14px; min-height: 44px; font-size: 19px; }
+}
+}

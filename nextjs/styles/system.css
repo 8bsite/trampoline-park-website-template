@@ -1,0 +1,55 @@
+/* system: from the HTML version's <style data-8b-part="system"> block */
+@layer template.atoms {
+.m-text { font-family: var(--font-3); font-size: clamp(16px, 1.25vw, 18px); font-stretch: 100%; font-weight: 400; line-height: 1.5; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-text-2 { font-family: var(--font-1); font-size: clamp(64px, 12vw, 200px); font-weight: 800; font-stretch: 75%; font-variation-settings: "opsz" 96; line-height: .84; letter-spacing: 0; text-transform: uppercase; font-style: normal; color: var(--color-2); -webkit-text-stroke: .05em var(--color-6); paint-order: stroke fill; }
+.m-text-3 { font-family: var(--font-1); font-size: clamp(52px, 7.4vw, 118px); font-weight: 800; font-stretch: 75%; font-variation-settings: "opsz" 96; line-height: .88; letter-spacing: 0; text-transform: uppercase; font-style: normal; }
+.m-text-4 { font-family: var(--font-1); font-size: clamp(32px, 3.6vw, 54px); font-weight: 800; font-stretch: 75%; font-variation-settings: "opsz" 96; line-height: .9; letter-spacing: 0; text-transform: uppercase; font-style: normal; }
+.m-text-5 { font-family: var(--font-3); font-size: clamp(18px, 1.6vw, 22px); font-stretch: 100%; font-weight: 500; line-height: 1.4; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-text-6 { font-family: var(--font-3); font-size: 15px; font-stretch: 100%; font-weight: 700; line-height: 1.3; letter-spacing: .02em; text-transform: none; font-style: normal; }
+.m-text-7 { font-family: var(--font-2); font-size: clamp(30px, 3vw, 44px); font-weight: 800; line-height: 1; letter-spacing: .01em; text-transform: uppercase; font-style: normal; -webkit-text-stroke: .12em var(--color-6); paint-order: stroke fill; }
+.m-badge { display: inline-block; font-family: var(--font-2); font-size: 20px; font-weight: 800; line-height: 1; letter-spacing: 0; text-transform: none; font-style: normal; padding: .5em .85em .55em; border-radius: var(--radius-1); background: var(--color-4); color: var(--color-3); border: 3px solid var(--color-6); box-shadow: var(--shadow-1); white-space: nowrap; }
+.m-badge-2 { display: inline-block; font-family: var(--font-2); font-size: 20px; font-weight: 800; line-height: 1; letter-spacing: 0; text-transform: none; font-style: normal; padding: .5em .85em .55em; border-radius: var(--radius-1); background: var(--color-2); color: var(--color-6); border: 3px solid var(--color-6); box-shadow: var(--shadow-1); white-space: nowrap; }
+.m-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 30px; border-radius: var(--radius-1); background: var(--color-2); color: var(--color-6); border: 3px solid var(--color-6); box-shadow: var(--shadow-1); text-decoration: none; cursor: pointer; font-family: var(--font-1); font-size: 23px; font-weight: 800; font-stretch: 75%; font-variation-settings: "opsz" 96; line-height: 1; letter-spacing: .01em; text-transform: uppercase; font-style: normal; }
+.m-btn-2 { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: var(--radius-1); background: var(--color-1); color: var(--color-3); border: 2px solid var(--color-3); text-decoration: none; cursor: pointer; font-family: var(--font-1); font-size: 21px; font-weight: 800; font-stretch: 75%; font-variation-settings: "opsz" 96; line-height: 1; letter-spacing: .01em; text-transform: uppercase; font-style: normal; }
+.m-btn-3 { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 30px; border-radius: var(--radius-1); background: var(--color-6); color: var(--color-2); border: 3px solid var(--color-6); box-shadow: var(--shadow-1); text-decoration: none; cursor: pointer; font-family: var(--font-1); font-size: 23px; font-weight: 800; font-stretch: 75%; font-variation-settings: "opsz" 96; line-height: 1; letter-spacing: .01em; text-transform: uppercase; font-style: normal; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .m-btn:hover, .m-btn-2:hover, .m-btn-3:hover { animation: m-boing .55s cubic-bezier(.3, .7, .4, 1); }
+}
+@media (hover: hover) {
+  .m-btn:hover { background: var(--color-3); }
+  .m-btn-2:hover { background: var(--color-4); }
+  .m-btn-3:hover { background: var(--color-4); color: var(--color-3); }
+}
+@keyframes m-boing {
+  0% { transform: scale(1, 1); }
+  25% { transform: scale(1.08, .86); }
+  50% { transform: scale(.95, 1.08) translateY(-4px); }
+  75% { transform: scale(1.02, .97); }
+  100% { transform: scale(1, 1); }
+}
+.m-link { font-family: var(--font-3); font-size: 17px; font-stretch: 100%; font-weight: 700; line-height: 1.4; letter-spacing: 0; text-transform: none; font-style: normal; color: inherit; text-decoration: none; padding-bottom: 5px; background: linear-gradient(currentColor, currentColor) 0 100% / 100% 2px no-repeat; }
+@media (hover: hover) {
+  .m-link:hover { background: none; text-decoration: underline wavy currentColor 2px; text-underline-offset: 6px; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .m-link:hover { animation: m-wiggle .5s ease-in-out; }
+}
+@keyframes m-wiggle { 0%, 100% { text-underline-offset: 6px; } 50% { text-underline-offset: 10px; } }
+.m-icon-btn { display: inline-grid; place-items: center; width: 56px; height: 56px; padding: 0; border-radius: 50%; border: 2px solid var(--color-3); background: var(--color-6); color: var(--color-3); cursor: pointer; }
+.m-icon-btn__icon { position: relative; width: 22px; height: 22px; }
+.m-icon-btn__icon::before, .m-icon-btn__icon::after { content: ""; position: absolute; left: 0; top: 10px; width: 22px; height: 3px; border-radius: 2px; background: currentColor; rotate: 45deg; }
+.m-icon-btn__icon::after { rotate: -45deg; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .m-icon-btn:hover .m-icon-btn__icon, summary:hover .faq__icon { animation: m-hop .45s cubic-bezier(.3, .7, .4, 1); }
+}
+@keyframes m-hop { 0%, 100% { translate: 0 0; } 40% { translate: 0 -7px; } 70% { translate: 0 1px; } }
+.m-surface { background: var(--color-6); color: var(--color-3); border-radius: var(--radius-2); box-shadow: var(--shadow-1); }
+.m-frame { position: relative; border: 6px solid var(--color-6); border-radius: var(--radius-2); overflow: hidden; background: var(--color-6); box-shadow: var(--shadow-1); }
+.m-frame > img { width: 100%; height: 100%; object-fit: cover; }
+.m-disc { position: relative; aspect-ratio: 1; border: 6px solid var(--color-6); border-radius: 50%; overflow: hidden; background: var(--color-6); box-shadow: var(--shadow-1); }
+.m-disc > img { width: 100%; height: 100%; object-fit: cover; }
+.m-wave { position: absolute; left: 0; bottom: calc(100% - 2px); width: 100%; height: clamp(44px, 6.5vw, 96px); overflow: visible; pointer-events: none; color: inherit; }
+.m-wave path { fill: currentColor; }
+.m-field { display: block; width: 100%; min-height: 52px; padding: 12px 16px; border: 2px solid var(--color-3); border-radius: var(--radius-3); background: var(--color-6); color: var(--color-3); font-family: var(--font-3); font-size: 17px; font-stretch: 100%; font-weight: 400; line-height: 1.3; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-field:focus-visible { outline: 3px solid var(--color-2); outline-offset: 2px; }
+}

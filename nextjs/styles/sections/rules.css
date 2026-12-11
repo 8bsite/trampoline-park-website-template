@@ -1,0 +1,18 @@
+/* section:rules: from the HTML version's <style data-8b-part="section:rules"> block */
+@layer template.sections {
+#rules { background: var(--color-2); color: var(--color-6); }
+#rules .m-wave { color: var(--color-2); }
+#rules .rl__title { color: var(--color-6); max-width: 12ch; }
+#rules .rl__wall { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: clamp(28px, 4vw, 64px); align-items: center; margin-top: clamp(40px, 5vw, 72px); }
+#rules .rl__list { display: flex; flex-wrap: wrap; gap: clamp(18px, 2.4vw, 32px); }
+#rules .rl__rule { flex: 1 1 260px; display: grid; gap: 10px; align-content: start; padding: 24px 26px 26px; border-radius: 30px; background: var(--color-6); color: var(--color-3); box-shadow: var(--shadow-1); }
+#rules .rl__rule:nth-child(odd) { rotate: -2.5deg; }
+#rules .rl__rule:nth-child(even) { rotate: 2deg; translate: 0 14px; }
+#rules .rl__rule .m-text-4 { color: var(--color-2); }
+#rules .rl__socks { aspect-ratio: 3 / 4; rotate: 6deg; }
+#rules .rl__socks img { object-position: 60% 50%; }
+@media (max-width: 860px) {
+  #rules .rl__wall { grid-template-columns: 1fr; }
+  #rules .rl__socks { width: 70%; justify-self: center; aspect-ratio: 4 / 3; }
+}
+}

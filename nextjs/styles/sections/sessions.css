@@ -1,0 +1,26 @@
+/* section:sessions: from the HTML version's <style data-8b-part="section:sessions"> block */
+@layer template.sections {
+#sessions { --ground: var(--color-4); --glow: 0; background: var(--ground); color: var(--color-3); }
+#sessions .ss__wave { color: var(--ground); }
+#sessions .ss__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+#sessions .ss__head { position: sticky; top: 18vh; }
+#sessions .ss__title { color: var(--color-3); font-size: clamp(56px, 8vw, 132px); }
+#sessions .ss__lead { max-width: 40ch; margin-bottom: 36px; }
+#sessions .ss__list { display: grid; gap: 22px; }
+#sessions .ss__ticket { position: relative; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); overflow: clip; }
+#sessions .ss__ticket::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: var(--glow); box-shadow: var(--shadow-2); }
+#sessions .ss__photo { min-height: 100%; }
+#sessions .ss__photo img { width: 100%; height: 100%; object-fit: cover; }
+#sessions .ss__info { display: grid; gap: 10px; align-content: start; padding: 24px 26px 26px; border-left: 3px dashed color-mix(in srgb, var(--color-3) 30%, transparent); }
+#sessions .ss__time { color: var(--color-2); }
+#sessions .ss__age { padding-top: 6px; }
+@media (max-width: 900px) {
+  #sessions .ss__grid { grid-template-columns: 1fr; }
+  #sessions .ss__head { position: static; }
+}
+@media (max-width: 560px) {
+  #sessions .ss__ticket { grid-template-columns: 1fr; }
+  #sessions .ss__photo { aspect-ratio: 16 / 9; }
+  #sessions .ss__info { border-left: 0; border-top: 3px dashed color-mix(in srgb, var(--color-3) 30%, transparent); }
+}
+}

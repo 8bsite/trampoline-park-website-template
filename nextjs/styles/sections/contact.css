@@ -1,0 +1,30 @@
+/* section:contact: from the HTML version's <style data-8b-part="section:contact"> block */
+@layer template.sections {
+#contact { background: var(--color-2); color: var(--color-6); }
+#contact .m-wave { color: var(--color-2); scale: -1 1; }
+#contact :focus-visible { outline-color: var(--color-6); }
+#contact .ct__form :focus-visible { outline-color: var(--color-2); }
+#contact .ct__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(36px, 6vw, 96px); align-items: start; }
+#contact .ct__info { position: relative; display: grid; gap: 24px; justify-items: start; }
+#contact .ct__title { color: var(--color-1); font-size: clamp(60px, 8.4vw, 136px); }
+#contact .ct__addr { font-style: normal; }
+#contact .ct__hours { display: grid; width: min(100%, 420px); border-top: 2px solid var(--color-6); }
+#contact .ct__hours > div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 2px solid color-mix(in srgb, var(--color-6) 45%, transparent); }
+#contact .ct__links { display: flex; flex-wrap: wrap; gap: 10px 26px; }
+#contact .ct__way { max-width: 42ch; }
+#contact .ct__tag { rotate: -5deg; }
+#contact .ct__form { display: grid; gap: 18px; padding: clamp(24px, 3vw, 40px); }
+#contact .ct__form .m-text-4 { color: var(--color-2); }
+#contact .ct__fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+#contact .ct__field { display: grid; gap: 6px; }
+#contact .ct__field--wide { grid-column: 1 / -1; }
+#contact .ct__send { justify-self: start; }
+#contact .ct__status:empty { display: none; }
+#contact .ct__status { padding: 12px 16px; border-radius: var(--radius-3); background: var(--color-4); color: var(--color-3); }
+@media (max-width: 860px) {
+  #contact .ct__grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  #contact .ct__fields { grid-template-columns: 1fr; }
+}
+}

@@ -1,0 +1,12 @@
+/* scene:prices: from the HTML version's <style data-8b-part="scene:prices"> block */
+@layer template.scenes {
+@media (min-width: 701px) {
+  [data-8b-live] #prices .pr__row { view-timeline: --prices-row block; view-timeline-inset: 0; }
+  [data-8b-live] #prices .pr__row > li { animation-name: prices-deal; animation-timeline: --prices-row; animation-range: cover 10vh cover 65vh; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform-origin: 50% 150%; }
+}
+@media (max-width: 700px) {
+  [data-8b-live] #prices .pr__row > li:not(:first-child) { animation-name: prices-slide; animation-timeline: view(); animation-range: cover 0% cover 30vh; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; }
+}
+@keyframes prices-deal { 0% { translate: var(--prices-x, 0px) var(--prices-y, 0px); rotate: calc((var(--i, 0) - (var(--n, 1) - 1) / 2) * 9deg); } 100% { translate: 0px 0px; rotate: 0deg; } }
+@keyframes prices-slide { 0% { translate: 0px var(--prices-drop, 0px); rotate: calc(5deg - 10deg * mod(var(--i, 0), 2)); } 100% { translate: 0px 0px; rotate: 0deg; } }
+}

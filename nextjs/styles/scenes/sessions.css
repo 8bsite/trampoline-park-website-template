@@ -1,0 +1,12 @@
+/* scene:sessions: from the HTML version's <style data-8b-part="scene:sessions"> block */
+@property --sessions-ground { syntax: '<color>'; inherits: true; initial-value: transparent; }
+@property --sessions-glow { syntax: '<number>'; inherits: true; initial-value: 1; }
+@layer template.scenes {
+[data-8b-live] #sessions, [data-8b-live] #sessions-title, [data-8b-live] #sessions .ss__ticket--glow { animation-timeline: --sessions-t1; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #sessions { view-timeline: --sessions-t1 block; view-timeline-inset: 0; animation-name: sessions-sessions---ground; animation-range: cover calc(17.0213% + 37.0213vh) cover calc(82.9787% - 52.0213vh); --ground: var(--sessions-ground); }
+[data-8b-live] #sessions-title { animation-name: sessions-sessions-title-color; animation-range: cover calc(60.6383% - 21.8617vh) cover calc(63.8298% - 26.1702vh); }
+[data-8b-live] #sessions .ss__ticket--glow { animation-name: sessions-li-m-surface---glow; animation-range: cover calc(89.3617% - 60.6383vh) cover calc(100% - 75vh); --glow: var(--sessions-glow); }
+@keyframes sessions-sessions---ground { 0% { --sessions-ground: var(--color-4); } 35.4839% { --sessions-ground: var(--color-5); } 38.7097% { --sessions-ground: var(--color-5); } 70.9677% { --sessions-ground: var(--color-2); } 74.1935% { --sessions-ground: var(--color-2); } 100% { --sessions-ground: var(--color-3); } }
+@keyframes sessions-sessions-title-color { 0% { color: var(--color-3); } 100% { color: var(--color-1); } }
+@keyframes sessions-li-m-surface---glow { 0% { --sessions-glow: 0; } 0.002% { --sessions-glow: 0.001; } 99.998% { --sessions-glow: 0.999; } 100% { --sessions-glow: 1; } }
+}

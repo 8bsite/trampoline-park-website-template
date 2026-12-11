@@ -1,0 +1,14 @@
+/* section:footer: from the HTML version's <style data-8b-part="section:footer"> block */
+@layer template.sections {
+#footer { position: relative; z-index: 1; background: var(--color-1); color: var(--color-3); padding: clamp(80px, 9vw, 130px) 0 0; }
+#footer .m-wave { color: var(--color-1); }
+#footer .ft__top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 40px; padding-bottom: 22px; border-bottom: 2px solid var(--color-3); }
+#footer .ft__links { display: flex; flex-wrap: wrap; gap: 10px 26px; }
+#footer .ft__meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 18px; }
+#footer .ft__mark-wrap { position: relative; margin-top: clamp(90px, 12vw, 180px); padding-bottom: clamp(20px, 3vw, 40px); }
+#footer .ft__mark { display: block; text-align: center; font-size: min(36vw, (100vw - 2 * var(--space-2)) / (var(--len) * .5)); line-height: .82; letter-spacing: .03em; -webkit-text-stroke: .045em var(--color-6); }
+#footer .ft__disc { position: absolute; width: clamp(70px, 9vw, 140px); z-index: 1; pointer-events: none; }
+#footer .ft__disc--1 { left: 3%; top: clamp(-120px, -9vw, -60px); rotate: -8deg; }
+#footer .ft__disc--2 { left: 44%; top: clamp(-150px, -11vw, -70px); rotate: 6deg; }
+#footer .ft__disc--3 { right: 4%; top: clamp(-110px, -8vw, -56px); }
+}

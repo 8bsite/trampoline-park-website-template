@@ -1,0 +1,23 @@
+/* base: from the HTML version's <style data-8b-part="base"> block */
+@layer template.base {
+/* font fallbacks */
+@font-face { font-family: "Bricolage Grotesque Fallback"; src: local("Arial Black"), local("Arial-Black"), local("Arial Bold"); font-weight: 800 1000; size-adjust: 53.1%; ascent-override: 175.1%; descent-override: 50.8%; line-gap-override: 0%; }
+@font-face { font-family: "Playpen Sans Fallback"; src: local("Arial Black"), local("Arial-Black"), local("Arial Bold"); font-weight: 800 1000; size-adjust: 94%; ascent-override: 124.4%; descent-override: 36.2%; line-gap-override: 0%; }
+@font-face { font-family: "Rethink Sans Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 93.5%; ascent-override: 105.8%; descent-override: 33.1%; line-gap-override: 0%; }
+@font-face { font-family: "Rethink Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 104.1%; ascent-override: 95.1%; descent-override: 29.8%; line-gap-override: 0%; }
+/* end font fallbacks */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: var(--8b-keep, 100%); }
+body { margin: 0; background: var(--color-1); color: var(--color-3); font-family: var(--font-3); font-size: 17px; line-height: 1.5; overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, h4, p, ul, ol, figure, dl, dd { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--color-3); outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip { position: fixed; left: 12px; top: -80px; z-index: 100; background: var(--color-6); color: var(--color-3); padding: 10px 16px; border-radius: var(--radius-3); font-weight: 700; }
+.skip:focus { top: 12px; }
+@media (prefers-reduced-motion: no-preference) {
+}
+}
