@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Bounce` is 6, `Hopla` is 5.
 - The wavy section edges are inline SVGs (class m-wave); each coloured section starts with one. Their colour follows the section's background.
 - The sessions background run (the scene:sessions keyframes) goes through --color-4, --color-5, --color-2 and --color-3, and the Glow Night glow is --shadow-2, drawn in --color-4: recolour through the tokens and the run follows.
@@ -51,10 +51,10 @@ All demo text, never to be invented:
 - Company: "© 2026 Hopla Trampoline Park Ltd" (footer).
 
 ## Known limits
-- Without scroll-driven animations (Firefox today) or with reduce motion on, the sessions section stays on the yellow morning ground; with motion it ends on the night ground. Both are complete and readable.
+- Without scroll-driven animations (older browsers) or with reduce motion on, the sessions section stays on the yellow morning ground; with motion it ends on the night ground. Both are complete and readable.
 - Three lists have per-item positions in CSS, so keep their counts or edit those rules: the opening fan (3 photos, nth-child), the party route (5 stops placed by nth-child along a drawn SVG path) and the league (6 rows: the starting order is fixed in the scene:league keyframes by li:nth-of-type, and the data-week attributes on the rows are not read, so with other results edit those keyframes or the rows repeat the demo's climbs and falls).
 - The league note under the table describes the animation ("Rows start in last Sunday's order"); edit or remove it with the rows.
 - With motion on, the inline kit splits the footer wordmark into letter spans (data-8b-split="chars") with a hidden copy for screen readers; the HTML keeps the whole word, so edit it there.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Hopla left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Hopla left only in class names.
