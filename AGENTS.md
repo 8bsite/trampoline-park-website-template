@@ -21,7 +21,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - The rules and the FAQ mention an online waiver, but the page has no waiver link: add one if you use a waiver service, or edit the text.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #f5e3cd (cream page background), `--color-2` #e2130f (red headings, buttons and red bands), `--color-3` #1b1b1b (text and the dark league band), `--color-4` #ffd750 (yellow stickers and yellow bands), `--color-5` #f4a804 (amber party route and timetable shade), `--color-6` #ffffff (white outlines on headings, photo frames, ticket cards and rule stickers); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, phone, email, form): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
